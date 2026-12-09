@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TextScanner</string>
+    <string name="app_tagline">Capture · Extract · Store</string>
+
+    <!-- Main Screen -->
+    <string name="open_camera">Open Camera</string>
+    <string name="scan_mode_off">Scan Mode</string>
+    <string name="scan_mode_on">Scan: ON</string>
+    <string name="extract_text">Extract Text</string>
+    <string name="save">Save</string>
+    <string name="clear">Clear</string>
+    <string name="copy">Copy</string>
+    <string name="extracted_text">Extracted Text</string>
+    <string name="recent_scans">Recent Scans</string>
+    <string name="view_all">View All</string>
+    <string name="no_scans_yet">No scans yet. Tap the camera button to start!</string>
+
+    <!-- Status Messages -->
+    <string name="ready_to_scan">Ready to scan</string>
+    <string name="loading_image">Loading image…</string>
+    <string name="image_ready">Image loaded</string>
+    <string name="extracting_text">Extracting text…</string>
+    <string name="extraction_complete">Extraction complete</string>
+    <string name="extraction_failed">Extraction failed</string>
+    <string name="saving">Saving…</string>
+    <string name="saved_success">Saved to history</string>
+
+    <!-- Placeholders -->
+    <string name="tap_camera_to_start">Tap \'Open Camera\' to capture an image</string>
+
+    <!-- History -->
+    <string name="no_history_yet">No scans yet</string>
+    <string name="no_history_subtitle">Capture your first image to see it appear here</string>
+    <string name="long_press_to_delete">Long press to delete</string>
+    <string name="no_text_extracted">No text was detected in this image</string>
+
+    <!-- Detail -->
+    <string name="scan_mode_badge">SCAN</string>
+
+    <!-- Badges -->
+    <string name="badge_scan_mode">SCAN</string>
+</resources>

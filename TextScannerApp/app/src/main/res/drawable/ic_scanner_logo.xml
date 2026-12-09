@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Outer rounded rectangle (document) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,10 L70,10 Q80,10 80,20 L80,80 Q80,90 70,90 L30,90 Q20,90 20,80 L20,20 Q20,10 30,10 Z"
+        android:fillAlpha="0.2"/>
+
+    <!-- Camera body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,35 L60,28 L40,28 L35,35 L25,35 Q22,35 22,38 L22,68 Q22,71 25,71 L75,71 Q78,71 78,68 L78,38 Q78,35 75,35 Z"/>
+
+    <!-- Camera lens outer -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M50,58 A11,11 0,1 1,61,47 A11,11 0,0 1,50,58 Z"/>
+
+    <!-- Camera lens inner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,54 A7,7 0,1 1,57,47 A7,7 0,0 1,50,54 Z"
+        android:fillAlpha="0.9"/>
+
+    <!-- Flash dot -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M68,40 A3,3 0,1 1,71,37 A3,3 0,0 1,68,40 Z"/>
+
+    <!-- Scan lines at bottom -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M30,78 L70,78"
+        android:strokeColor="#1A73E8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"/>
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M35,84 L65,84"
+        android:strokeColor="#1A73E8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"/>
+</vector>

@@ -1,0 +1,47 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+*.ipr
+*.iws
+captures/
+.navigation/
+output.json
+
+# Log files
+*.log
+
+# Keystore / signing files
+*.jks
+*.keystore
+
+# Proguard / R8 generated files
+proguard/
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Version control / temp files
+*.bak
+*.swp
+*~
